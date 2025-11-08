@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>WAKTU KONVERSI DETIK</h1>
+    jam berapa:
+    <input type="number" id="jam" placeholder="masukan jam"><br>
+    menit berapa:
+    <input type="number" id="menit" placeholder="masukan menit"><br>
+    detik berapa:
+    <input type="number" id="detik" placeholder="masukan detik"><br>
+    <button onclick="Hitung()">lihat hasil</button>
+    <h3 id="d"></h3>
+    <script>
+        function Hitung() {
+        let jam = Number (document.getElementById("jam").value);
+        let menit = Number (document.getElementById("menit").value);
+        let detik =  Number (document.getElementById("detik").value);
+
+        let total = jam * 3600 + menit * 60 + detik;
+        
+        document.getElementById("d").innerHTML = "hasil seluruh waktu adalah " + total + " detik";
+        }
+    </script>
+</body>
+</html>
